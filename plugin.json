@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "simorago",
+  "version": "0.1.0",
+  "description": "Travel eSIM plans from simorago.com for AI agents: the SimoraGo MCP server plus skills to find, recommend and check coverage of travel eSIM plans.",
+  "author": { "name": "Simplestoolbar Ltd", "email": "support@simorago.com", "url": "https://simorago.com" },
+  "homepage": "https://simorago.com",
+  "repository": "https://github.com/simorago/agent-kit",
+  "license": "MIT",
+  "keywords": ["esim", "travel", "mobile-data", "mcp", "simorago"]
+}

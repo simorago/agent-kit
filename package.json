@@ -1,0 +1,15 @@
+{
+  "name": "simorago",
+  "version": "0.1.0",
+  "description": "Travel eSIM plans from simorago.com on the command line: search, recommend for a trip, check country coverage. Read-only, no key.",
+  "keywords": ["esim", "travel-esim", "mobile-data", "roaming", "mcp", "cli", "simorago", "agent-skills"],
+  "homepage": "https://simorago.com",
+  "repository": { "type": "git", "url": "git+https://github.com/simorago/agent-kit.git" },
+  "bugs": { "url": "https://github.com/simorago/agent-kit/issues", "email": "support@simorago.com" },
+  "author": "Simplestoolbar Ltd <support@simorago.com> (https://simorago.com)",
+  "license": "MIT",
+  "type": "module",
+  "bin": { "simorago": "cli/simorago.mjs" },
+  "files": ["cli/", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" }
+}
