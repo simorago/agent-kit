@@ -1,6 +1,6 @@
 ---
 name: find-esim-plan
-description: Find and compare SimoraGo travel eSIM plans for a destination: price, data, validity, daily high-speed cap, speed after the cap, hotspot rule and networks, through the plan API, the MCP server or the A2A agent. Use when someone is travelling abroad and needs mobile data without roaming charges: which eSIM to buy for a trip, how much data they need, whether a plan covers a country, or what a plan costs.
+description: "Find and compare SimoraGo travel eSIM plans for a destination: price, data, validity, daily high-speed cap, speed after the cap, hotspot rule and networks, through the plan API, the MCP server or the A2A agent. Use when someone is travelling abroad and needs mobile data without roaming charges: which eSIM to buy for a trip, how much data they need, whether a plan covers a country, or what a plan costs."
 ---
 
 # Find a travel eSIM plan on SimoraGo
