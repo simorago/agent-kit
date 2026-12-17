@@ -29,6 +29,9 @@ npx skills add simorago/agent-kit
 | [find-esim-plan](skills/find-esim-plan/SKILL.md) | Someone needs a travel eSIM and wants plans compared by price, data, validity or daily limit |
 | [recommend-esim-for-trip](skills/recommend-esim-for-trip/SKILL.md) | Someone asks which eSIM to buy for a specific trip and how much data they need |
 | [check-esim-coverage](skills/check-esim-coverage/SKILL.md) | Someone asks whether a plan or region covers a given country |
+| [compare-esim-day-passes](skills/compare-esim-day-passes/SKILL.md) | Someone wants an unlimited or daily eSIM, or a 1 to 7 day pass compared with a fixed-data plan |
+| [buy-esim-plan](skills/buy-esim-plan/SKILL.md) | Someone wants to buy a plan: get the checkout link and say whether checkout is open |
+| [esim-install-and-refunds](skills/esim-install-and-refunds/SKILL.md) | Someone asks how to install the eSIM, whether their phone works, or about refunds |
 
 The skills are also published on simorago.com: [/.well-known/agent-skills/index.json](https://simorago.com/.well-known/agent-skills/index.json).
 

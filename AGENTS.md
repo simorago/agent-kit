@@ -6,7 +6,7 @@ Instructions for AI coding agents working in this repository or using SimoraGo (
 
 The public agent kit for SimoraGo, a travel eSIM store at https://simorago.com:
 
-- `skills/`: Agent Skills (`SKILL.md`) for finding, recommending and checking coverage of travel eSIM plans.
+- `skills/`: Agent Skills (`SKILL.md`) for finding, recommending and checking coverage of travel eSIM plans, comparing day passes, getting the checkout link, and install and refund questions.
 - `plugin.json` and `mcp.json`: an Agent Plugin (agent-plugins.org) that bundles the skills with the SimoraGo MCP server.
 - `cli/simorago.mjs`: the `simorago` command-line tool (npm package `simorago`), no dependencies, Node 18 or newer.
 
